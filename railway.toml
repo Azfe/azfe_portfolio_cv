@@ -1,6 +1,6 @@
 [build]
-buildCommand = "npm install --include=dev && npm run build"
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
 
 [deploy]
-startCommand = "npm start"
-restartPolicyType = "on_failure"
+restartPolicyType = "ON_FAILURE"
