@@ -86,5 +86,5 @@ export const fallbackAdditionalTraining = [
 
 export const fallbackLanguages = [
   { name: 'Español', proficiency: 'c2' },
-  { name: 'Inglés', proficiency: 'b2' },
+  { name: 'Inglés', proficiency: 'b1' },
 ];
